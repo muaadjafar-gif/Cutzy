@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cutzy</title>
+    <link rel="stylesheet" href="cutzy.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+<body>
+     <header>
+        <nav>
+            <div class="logo">
+                <img src="images/cutzy.png" alt="" class="log">
+            </div>
+            <input type="checkbox" id="click" style="display: none;">
+            <label for="click" class="label" onclick="toggleMobileNav()">&#9776;</label>
+            <div class="menu">
+                <a href="#" class="men">Home</a>
+                <a href="#section-one" class="men">Menu</a>
+                <a href="#section-two" class="men">About Us</a>
+                <a href="#section-four" class="men">Contact</a>
+            </div>
+        </nav>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#" onclick="closeMobileNav()">Home</a>
+            <a href="#section-one" onclick="closeMobileNav()">Menu</a>
+            <a href="#section-two" onclick="closeMobileNav()">About Us</a>
+            <a href="#section-four" onclick="closeMobileNav()">Contact</a>
+        </div>
+     </header>
+    <main>
+        <div class="left-section">
+            <div class="hero">
+                <h1 class="heading">
+                    Freshness,<br>Ready in Every Bite
+                </h1>
+                <div class="right-section">
+                    <div class="poster">
+                        <img src="images/fruit.png" alt="" class="post">
+                    </div>
+                </div>
+                <p class="quote"> 
+                    Enjoy perfectly cut fruits, packed with health, taste, and convenience.
+                </p>  
+                <div class="trust">
+                <p class="fresh">🌿100% fresh</p> 
+                <p class="eat">⚡Ready to Eat</p>
+                <p class="hygienic">💚Hygienic</p>
+                </div>
+                <div class="buttons">
+                    <a href="#section-one"><button class="button">Order Now</button></a>
+                    <a href="#section-one"><button class="button">View Menu</button></a>
+                </div>
+            </div>
+        </div>
+        <section class="section-one" id="section-one">
+            <div class="item">
+                <img src="images/fruit-1.png" alt="" class="fruite">
+                <p class="rate">₹119</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="item">
+                <img src="images/fruit-2.png" alt="" class="fruite">
+                <p class="rate">₹89</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="item">
+                <img src="images/fruit-3.png" alt="" class="fruite">
+                <p class="rate">₹99</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="item">
+                <img src="images/fruit-4.png" alt="" class="fruite">
+                <p class="rate">₹49</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="item">
+                <img src="images/fruit-5.png" alt="" class="fruite">
+                <p class="rate">₹49</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="item">
+                <img src="images/fruit-6.png" alt="" class="fruite">
+                <p class="rate">₹39</p>
+                <button class="order">Order Now</button>
+            </div>
+        </section>
+        <section class="section-two" id="section-two">
+            <div class="about-image">
+                <img src="images/about.png" alt="" class="aboutimg">
+            </div>
+            <div class="about">
+                <div class="cutzy-bg">
+                    <img src="images/cutzy-bg.png" alt="" class="cut">
+                </div>
+                <div class="about-text">
+                    <h3 class="about-h">Fresh. Healthy. Made for You.</h3>
+                    <p class="about-p">At Cutzy, we believe healthy eating should be simple,<br> delicious, and accessible for everyone.</p>
+                    <p class="about-p">Cutzy was created with a simple idea to bring fresh, hygienic, and ready-to-eat fruits to people with busy lifestyles.
+We noticed that many people want to eat healthy but don’t have the time to prepare it. That’s where Cutzy comes in.</p>
+                </div>
+            </div>
+        </section>
+        <section class="section-three">
+            <div class="offer">
+                <h3 class="offer-head">
+                    We Offers
+                </h3>
+                <ul class="offer-items">
+                    <li>🍇 Fresh Cut Fruits</li>
+                    <li>🍉 Ready-to-eat Fruit Cups</li>
+                    <li>🍓 Premium Fruit Mixes</li>
+                    <li>🍍 Seasonal Specials</li>
+                </ul>
+            </div>
+            <div class="offer">
+                <h3 class="offer-head">
+                    Why Choose Cutzy
+                </h3>
+                <ul class="offer-items">
+                    <li>🍃 100% Fresh Fruits</li>
+                    <li>🧴 Hygienic Packaging</li>
+                    <li>💸 Affordable Prices</li>
+                    <li>🥗 Ready to Eat</li>
+                </ul>
+            </div>
+        </section>
+        <section class="section-four" id="section-four">
+            <div class="contact">
+                <h3 class="come">
+                    Start your healthy journey with Cutzy today!
+                </h3>
+                <div class="form-section">
+                    <p class="para">Fresh fruits are just one message away!</p>
+                    <form action="" class="form">
+                        <div class="input">
+                            <label for="">Name</label>
+                            <input type="text" placeholder="Enter your name">
+                        </div>
+                        <div class="input">
+                            <label for="">Phone Number</label>
+                            <input type="tel" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="input">
+                            <label for="">Email (Optional)</label>
+                            <input type="email" placeholder="Enter your email id">
+                        </div>
+                        <div class="input">
+                            <label for="">Message</label>
+                            <textarea placeholder="Write your Message..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message </button>
+                    </form>
+                </div>
+            </div>
+            <div class="whatsapp">
+                <div class="details">
+                    <h1 class="phone">
+                        Contact Details
+                    </h1>
+                    <div class="call">
+                        <p>📞 Phone: +91 7559979713</p>
+                        <p><i class="fa-brands fa-whatsapp"></i> WhatsApp<a href="#">Click to Chat</a></p>
+                        <p>📧 Email: cutzy@email.com</p>
+                        <p class="align">📍 Location: Valanchery,<span class="extra-space"> Malappuram, Kerala</span></p>
+                        <p>🚚 All Kerala Delivery</p>
+                    </div>
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i>Facebook</a>
+                        <a href="#" class="wha"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <div class="brand">
+                <img src="images/cutzy-bg.png" alt="" class="brand-image">
+            </div>
+            <p>Fresh. Healthy. Ready to Eat.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#section-one">Menu</a></li>
+                <li><a href="#section-two">About</a></li>
+                <li><a href="#section-four">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p><i class="fa-solid fa-phone"></i> +91 7559979713</p>
+            <p><i class="fa-solid fa-envelope"></i> cutzy@email.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> Valanchery, Malappuram, Kerala</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        <p>© 2026 Cutzy. All rights reserved.</p>
+    </div>
+</footer>
+</body>
+</html>
+
+
